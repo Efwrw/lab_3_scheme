@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="lYkwpkWq8AHyctFWkmix">
-    <mxGraphModel dx="285" dy="1460" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="688" dy="1627" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -995,7 +995,7 @@
             <mxPoint x="876.24" y="110" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="aFnFnV-npdFllT24tr7T-293" connectable="0" parent="aFnFnV-npdFllT24tr7T-276" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=14;" value="ALU_OUT&lt;div&gt;[32&lt;/div&gt;" vertex="1">
+        <mxCell id="aFnFnV-npdFllT24tr7T-293" connectable="0" parent="aFnFnV-npdFllT24tr7T-276" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=14;" value="ALU_OUT&lt;div&gt;32&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.1681" y="1" as="geometry">
             <mxPoint y="-3" as="offset" />
           </mxGeometry>
@@ -1012,7 +1012,7 @@
             <mxPoint x="1100" y="-180" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="aFnFnV-npdFllT24tr7T-280" connectable="0" parent="aFnFnV-npdFllT24tr7T-279" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=14;" value="Y_SEL" vertex="1">
+        <mxCell id="aFnFnV-npdFllT24tr7T-280" connectable="0" parent="aFnFnV-npdFllT24tr7T-279" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=14;" value="Y_SEL&lt;div&gt;2&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="0.3307" y="-1" as="geometry">
             <mxPoint x="17" y="1" as="offset" />
           </mxGeometry>
@@ -1023,7 +1023,7 @@
             <mxPoint x="750" y="-180" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="aFnFnV-npdFllT24tr7T-282" connectable="0" parent="aFnFnV-npdFllT24tr7T-281" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=14;" value="X_SEL" vertex="1">
+        <mxCell id="aFnFnV-npdFllT24tr7T-282" connectable="0" parent="aFnFnV-npdFllT24tr7T-281" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=14;" value="X_SEL&lt;div&gt;2&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.3486" y="2" as="geometry">
             <mxPoint x="14" y="2" as="offset" />
           </mxGeometry>
@@ -2129,7 +2129,7 @@
             <mxPoint x="13" y="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="1n-n4AMhQJEpDUeJs1MM-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;" value="uPC_ADDR" vertex="1">
+        <mxCell id="1n-n4AMhQJEpDUeJs1MM-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;" value="uPC_ADDER" vertex="1">
           <mxGeometry height="60" width="107" x="2445.5" y="617" as="geometry" />
         </mxCell>
         <mxCell id="1n-n4AMhQJEpDUeJs1MM-17" edge="1" parent="1" source="1n-n4AMhQJEpDUeJs1MM-16" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="1n-n4AMhQJEpDUeJs1MM-11">
@@ -2146,7 +2146,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="1n-n4AMhQJEpDUeJs1MM-39" connectable="0" parent="1n-n4AMhQJEpDUeJs1MM-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NEXT_ADDR" vertex="1">
+        <mxCell id="1n-n4AMhQJEpDUeJs1MM-39" connectable="0" parent="1n-n4AMhQJEpDUeJs1MM-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="NEXT_ADDR&lt;div&gt;8&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.3726" y="-2" as="geometry">
             <mxPoint x="-51" y="1" as="offset" />
           </mxGeometry>
@@ -2159,12 +2159,12 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="1n-n4AMhQJEpDUeJs1MM-51" connectable="0" parent="1n-n4AMhQJEpDUeJs1MM-50" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="BRANCH_MODE" vertex="1">
+        <mxCell id="1n-n4AMhQJEpDUeJs1MM-51" connectable="0" parent="1n-n4AMhQJEpDUeJs1MM-50" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="BRANCH_MODE&lt;div&gt;2&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="0.0807" y="1" as="geometry">
             <mxPoint x="-13" y="-3" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="1n-n4AMhQJEpDUeJs1MM-18" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=2;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;MICROCODE_ROM&lt;/font&gt;" vertex="1">
+        <mxCell id="1n-n4AMhQJEpDUeJs1MM-18" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=2;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;MICROCODE_ROM&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;256x64&lt;/font&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="70" width="290" x="2793" y="745" as="geometry" />
         </mxCell>
         <mxCell id="1n-n4AMhQJEpDUeJs1MM-25" edge="1" parent="1" source="1n-n4AMhQJEpDUeJs1MM-19" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="1n-n4AMhQJEpDUeJs1MM-15">
@@ -2215,16 +2215,21 @@
             <mxPoint x="2608" y="803" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="1n-n4AMhQJEpDUeJs1MM-41" connectable="0" parent="1n-n4AMhQJEpDUeJs1MM-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="ENTRY_ADDR" vertex="1">
+        <mxCell id="1n-n4AMhQJEpDUeJs1MM-41" connectable="0" parent="1n-n4AMhQJEpDUeJs1MM-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="ENTRY_ADDR&lt;div&gt;8&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="0.5691" y="3" as="geometry">
-            <mxPoint x="18" y="4" as="offset" />
+            <mxPoint x="18" y="-20" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="1n-n4AMhQJEpDUeJs1MM-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;" value="DISPATCH_ROM" vertex="1">
+        <mxCell id="1n-n4AMhQJEpDUeJs1MM-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;" value="DISPATCH_ROM&lt;div&gt;256x8&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="160" x="2575" y="453" as="geometry" />
         </mxCell>
         <mxCell id="1n-n4AMhQJEpDUeJs1MM-62" edge="1" parent="1" source="1n-n4AMhQJEpDUeJs1MM-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;startSize=8;endSize=8;entryX=0.403;entryY=0.027;entryDx=0;entryDy=0;entryPerimeter=0;" target="1n-n4AMhQJEpDUeJs1MM-47" value="">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1n-n4AMhQJEpDUeJs1MM-110" connectable="0" parent="1n-n4AMhQJEpDUeJs1MM-62" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="COND&lt;div&gt;1&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2078" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="1n-n4AMhQJEpDUeJs1MM-42" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;direction=west;strokeWidth=2;newEdgeStyle=%7B%22edgeStyle%22%3A%22orthogonalEdgeStyle%22%2C%22rounded%22%3A%220%22%2C%22orthogonalLoop%22%3A%221%22%2C%22jettySize%22%3A%22auto%22%2C%22html%22%3A%221%22%2C%22defaultLabelBackgroundColor%22%3A%22page%22%2C%22labelPadding%22%3A%220%204%22%7D;fontSize=14;" value="MUX_COND" vertex="1">
           <mxGeometry height="60" width="172.5" x="2768" y="466" as="geometry" />
